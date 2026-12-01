@@ -1,0 +1,19 @@
+/* الأساسيات المشتركة بين كل الأقسام: الخطوط، الأزرار، العناوين، أنيميشن الظهور */
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:17px/1.65 'Figtree',system-ui,sans-serif;background:var(--bg);color:var(--text);transition:background .5s,color .5s}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;color:var(--heading);line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:80px 24px}
+.band{background:var(--surface);transition:background .5s}
+.title{font-size:clamp(30px,4vw,42px);font-weight:800;margin-bottom:28px}
+.title::after{content:'';display:block;width:60px;height:6px;border-radius:9px;background:var(--accent);margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px 'Figtree';padding:12px 22px;border-radius:14px;border:2px solid var(--heading);background:transparent;color:var(--heading);cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--heading)}.btn.main{background:var(--primary);color:var(--primaryText)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{padding:4px 13px;border-radius:99px;background:var(--bg);border:1.5px solid var(--border);font-size:14px;font-weight:500;transition:transform .2s,background .2s}
+.chips span:hover{transform:translateY(-3px) rotate(-2deg);background:var(--secondary)}
+/* أنيميشن الظهور (Reveal) */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:14px;border-top:1.5px solid var(--border)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}

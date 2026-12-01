@@ -1,0 +1,4 @@
+.tl{list-style:none;border-left:3px dashed var(--primary);margin-left:8px;padding-left:30px}
+.tl li{position:relative;margin-bottom:34px}.tl li::before{content:'';position:absolute;left:-42px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid var(--heading)}
+.when{font-weight:600;color:var(--primary);font-size:14px}.tl h3{font-size:23px}.tl b{display:block;color:var(--heading);margin:2px 0 6px;opacity:.8}.tl p{max-width:64ch}
+.note{color:var(--muted);font-size:14px;max-width:80ch}

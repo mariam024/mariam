@@ -1,0 +1,7 @@
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:var(--bg);border-bottom:1.5px solid var(--border)}
+.logo{font:800 26px 'Bricolage Grotesque';color:var(--heading);text-decoration:none}.logo span{color:var(--accent)}
+.nav nav{display:flex;gap:4px}.nav nav a{padding:6px 14px;border-radius:99px;color:var(--heading);text-decoration:none;font-weight:500;transition:background .2s}
+.nav nav a:hover{background:var(--secondary)}
+.tools{display:flex;gap:8px}.round{width:40px;height:40px;border-radius:50%;border:2px solid var(--heading);background:var(--surface);color:var(--heading);display:grid;place-items:center;cursor:pointer;transition:transform .5s}
+.round:hover{transform:rotate(30deg)}.burger{display:none}
+@media(max-width:820px){.burger{display:grid}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px 24px;border-bottom:1.5px solid var(--border)}.nav nav.open{display:flex}}
